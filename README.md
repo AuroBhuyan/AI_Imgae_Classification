@@ -1,7 +1,8 @@
 # AI-Powered Image Classification System Project Report
 
 ## 1. Introduction
-To design, train, and evaluate an AI model capable of classifying images into multiple categories using deep learning techniques.
+- To design, train, and evaluate an AI model capable of classifying images into multiple categories using deep learning techniques.
+- To classify 5 diffrent class of flowers - rose, daisy, sunflower, dandelion, tulip
 
 ## 2. Objectives
 - To apply proper image data processing technique

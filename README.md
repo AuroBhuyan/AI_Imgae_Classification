@@ -106,5 +106,25 @@ To design, train, and evaluate an AI model capable of classifying images into mu
 ![Loss](/pics/loss_1.png)
 
 ## 7. Additional Ideas
+- Sometimes the user might upload an image that is not in any of the five flower classes.
+- Added a confidence check based on the model’s softmax output.
+- If the confidence is below a certain threshold, the image is treated as unknown or random. 
 
 ## 8. Conclusion
+- Developed a CNN model that can identify five different types of flowers.
+- Prepared and augmented the dataset to enhance the model’s learning and performance.
+- Assessed the model with metrics like accuracy, loss, confusion matrix, and precision/recall, achieving satisfactory results.
+- Added a confidence-based mechanism to detect images outside the known flower classes.
+- Set up a local Streamlit app to allow interactive use of the model.
+
+## 9. Demo
+- **Sunflower**  
+  ![Alt text](/pics/sunflower.png)
+- **Rose**  
+  ![Alt text](/pics/rose.png)
+- **Tulip**  
+  ![Alt text](/pics/tulip.png)
+- **Maple**  
+  ![Alt text](/pics/maple.png)
+- **Bicycle**  
+  ![Alt text](/pics/cycle.png)

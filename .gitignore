@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env/
+
+# Dataset folder
+data/
+*.csv
+*.txt
+*.zip
+
+# Model files
+*.h5
+*.ckpt
+*.pb
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# Other system files
+Thumbs.db
+processed_data/
+*.pkl
